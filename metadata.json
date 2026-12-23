@@ -1,0 +1,6 @@
+{
+  "name": "AR Mobile Shop",
+  "description": "Offline-capable mobile phone shop POS, inventory, IMEI tracking, spare parts, repair management, barcode printing, warranty, debts, cash register, expenses, and reporting system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

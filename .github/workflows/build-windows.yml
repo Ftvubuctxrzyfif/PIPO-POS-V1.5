@@ -1,0 +1,50 @@
+name: Build Windows Installer (.EXE)
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Electron packaging tools
+        run: npm install -D electron@36 electron-builder@26
+
+      - name: Build frontend and server
+        run: |
+          npm run build
+          npm run build:server
+
+      - name: Build Windows NSIS installer (.exe)
+        run: npx electron-builder --win --config electron-builder.json --publish never
+
+      - name: Verify installer
+        shell: pwsh
+        run: |
+          $installer = Get-ChildItem release -Filter "*.exe" | Select-Object -First 1
+          if (-not $installer) {
+            throw "Windows installer was not generated."
+          }
+          Write-Host "Installer generated: $($installer.FullName)"
+
+      - name: Upload installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PIPO-POS-V1.2-Windows-Installer
+          path: release/PIPO-POS-V1.2-Setup.exe
+          if-no-files-found: error
+          retention-days: 30

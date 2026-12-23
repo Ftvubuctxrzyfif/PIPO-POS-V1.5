@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="PIPO mobilePOS">
+  <defs>
+    <linearGradient id="pipo-bg" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="48%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="pipo-sheen" x1="64" y1="32" x2="360" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pipo-accent" x1="184" y1="152" x2="360" y2="328" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle emblem -->
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="url(#pipo-bg)"/>
+  <rect x="22" y="22" width="468" height="468" rx="106" fill="none" stroke="url(#pipo-sheen)" stroke-width="4"/>
+
+  <!-- Precision smartphone frame -->
+  <rect x="132" y="88" width="248" height="336" rx="46" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round"/>
+
+  <!-- Top speaker / sensor notch -->
+  <rect x="220" y="124" width="72" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.9"/>
+
+  <!-- Bold geometric 'P' monogram inside screen (also reads as POS terminal card + tap signal) -->
+  <path
+    d="M196 178 H274 C308 178 332 200 332 232 C332 264 308 286 274 286 H232 V340 H196 Z M232 212 V252 H271 C285 252 295 244 295 232 C295 220 285 212 271 212 Z"
+    fill="#FFFFFF"
+    fill-rule="evenodd"
+  />
+
+  <!-- Sky-blue POS barcode / scan confirmation accent bars -->
+  <rect x="256" y="310" width="76" height="18" rx="9" fill="url(#pipo-accent)"/>
+  <rect x="256" y="340" width="48" height="14" rx="7" fill="#7DD3FC" fill-opacity="0.8"/>
+
+  <!-- Bottom home / swipe bar -->
+  <rect x="218" y="376" width="76" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.72"/>
+</svg>

@@ -1,0 +1,951 @@
+# COMPLETE DEVELOPMENT REQUEST — AR MOBILE SHOP
+## Professional Offline Mobile Shop POS, Inventory & Repair Management System for Windows
+
+I am providing you with the source code of my existing mobile shop management system.
+
+I want you to turn it into a complete, professional, reliable **Windows desktop application (.EXE)** named **AR Mobile Shop**.
+
+This is a complete development task. Read and understand the entire existing project before making changes.
+
+**IMPORTANT: Do not remove existing features or functionality. Improve and complete the application while preserving its current design.**
+
+---
+
+# 1. MOST IMPORTANT RULE: PRESERVE THE EXISTING DESIGN
+
+I want to keep the existing application theme exactly as it is.
+
+Do NOT unnecessarily change:
+- Overall theme and appearance.
+- Main colors and background colors.
+- Fonts and typography.
+- Sidebar design and navigation.
+- Header and dashboard layout.
+- Buttons, icons, cards and tables.
+- Spacing, borders, shadows and general styling.
+- Existing page layouts and user experience.
+
+Do not redesign the application or replace its interface with a different template.
+
+Only make design changes when absolutely necessary for functionality, usability, responsiveness or bug fixes. Any necessary changes must match the existing design.
+
+The final application should look like the same application, just more complete, powerful and reliable.
+
+# 2. WINDOWS DESKTOP APPLICATION — EXE
+
+Convert the existing web application into a genuine Windows desktop application.
+
+Requirements:
+- Provide a professional Windows installer (`.exe`).
+- Use Electron or another suitable desktop framework.
+- The application must open directly from its desktop shortcut.
+- Create a desktop shortcut and Start Menu shortcut.
+- Use the application name: AR Mobile Shop.
+- Include a professional application icon.
+- No browser window or browser address bar.
+- No Chrome or Edge app window.
+- No visible Command Prompt or PowerShell window.
+- No manual terminal commands required by the shop owner.
+- No need for the user to install Node.js separately.
+- No need to start the server manually.
+- Start the local backend automatically in the background when the application opens, if the architecture requires one.
+- Stop background processes safely when the application closes.
+- Prevent multiple application instances from causing database conflicts.
+- Handle port conflicts safely if a local server is used.
+- The application must not depend on an internet connection to start or operate its core features.
+
+The installer must include all required application files and runtime dependencies.
+
+Do not simply create a shortcut to a browser or a BAT file. Deliver a proper desktop application.
+
+# 3. OFFLINE FUNCTIONALITY — ESSENTIAL
+
+The application is for a real mobile phone shop and must work without internet.
+
+All essential operations must work completely offline, including:
+
+- Login and user authentication.
+- Dashboard.
+- Point of Sale.
+- Barcode scanning.
+- Products and inventory.
+- Spare parts management.
+- Repair management.
+- Customers and suppliers.
+- Purchases.
+- Sales and invoices.
+- Payments and debts.
+- Returns and exchanges.
+- Warranty management.
+- Cash register.
+- Expenses.
+- Reports and statistics.
+- Printing and PDF generation.
+- User management and permissions.
+- Settings.
+- Backup and restore.
+- Arabic, French and English languages.
+
+Important:
+- Bundle all required JavaScript, CSS, fonts, icons and other assets locally.
+- Remove essential dependencies on external CDNs.
+- Do not require online APIs for core functionality.
+- Do not require internet access for login, database operations, printing or reports.
+- Internet may be used for optional updates or future online features, but never as a requirement for normal shop operations.
+
+# 4. FIRST INSTALLATION AND DATABASE
+
+I want the installed application to start completely fresh, as if it were a brand-new shop system.
+
+Do not include any old customer records, sales, purchases, repairs, products, invoices, debts, cash movements or other test/business data from the development database.
+
+However:
+- Keep the database structure and all required tables.
+- Keep the necessary default configuration.
+- Initialize the application correctly.
+- Create a secure initial administrator account or a first-run administrator setup.
+- Do not delete or reset the database every time the application starts.
+- Once the shop starts using the application, all data must remain saved after closing and reopening it.
+- Application upgrades must preserve all existing business data.
+- Never overwrite a user's database with the development database during updates.
+
+Store persistent application data in an appropriate Windows application-data directory, such as:
+
+`%APPDATA%\AR Mobile Shop\`
+
+Keep the database, uploads, receipts, photos and backups in appropriate persistent locations.
+
+Add database migration handling so future updates do not destroy existing data.
+
+Provide a protected option to reset the shop data, with a backup and clear confirmation before any destructive operation.
+
+# 5. DASHBOARD
+
+Keep the existing dashboard design and make sure all information is accurate and updated automatically.
+
+Include:
+- Total sales.
+- Today's sales.
+- Monthly sales.
+- Total profit.
+- Net profit.
+- Total expenses.
+- Cash balance.
+- Customer debts.
+- Supplier debts.
+- Total inventory value.
+- Low-stock products.
+- Out-of-stock products.
+- Pending repairs.
+- Completed repairs.
+- Recent sales.
+- Recent purchases.
+- Recent repairs.
+- Sales and profit charts.
+- Important notifications and alerts.
+
+All figures must come from actual database records, not sample or hardcoded data.
+
+# 6. POINT OF SALE (POS)
+
+Create a complete and reliable POS system.
+
+Include:
+- Fast product search.
+- Search by product name.
+- Search by SKU.
+- Search by barcode.
+- Barcode scanner support.
+- Add products by scanning.
+- Quantity controls.
+- Multiple products in one sale.
+- Discounts per item.
+- Overall sale discounts.
+- Taxes where configured.
+- Automatic subtotal and total calculations.
+- Cash payments.
+- Card payments.
+- Other payment methods.
+- Partial payments.
+- Split payments.
+- Credit sales.
+- Customer selection.
+- Walk-in customer option.
+- Payment status.
+- Remaining balance.
+- Invoice generation.
+- Receipt printing.
+- Sale cancellation with proper permission.
+- Returns and exchanges linked to original sales.
+
+Stock must automatically decrease after a completed sale.
+
+Do not deduct stock twice.
+
+Prevent invalid quantities and sales of unavailable stock unless an authorized setting allows it.
+
+# 7. COMPLETE BARCODE SYSTEM
+
+This is a very important requirement.
+
+I need a proper barcode system throughout the entire application.
+
+Every product and spare part should support:
+- Unique SKU.
+- Unique barcode.
+- Automatically generated barcode.
+- Manually entered barcode.
+- Barcode editing with proper permissions.
+- Barcode search.
+- Barcode display.
+- Barcode printing.
+- Barcode label generation.
+
+Support commonly used formats where appropriate, including:
+- EAN-13.
+- EAN-8.
+- Code 128.
+
+Barcode functionality must work for:
+- Mobile phones.
+- Accessories.
+- Spare parts.
+- Repair parts.
+- Other inventory items.
+
+Barcode scanner requirements:
+- Support ordinary USB barcode scanners that work as keyboard input.
+- Detect scanned codes correctly.
+- Search for the corresponding product automatically.
+- Add the product to the POS cart when appropriate.
+- Allow scanning in inventory and purchasing screens.
+- Allow scanning spare parts in repair orders.
+- Handle unknown barcodes properly.
+- Prevent duplicate barcode assignments.
+- Do not require an internet connection.
+
+Add barcode label printing with configurable:
+- Label size.
+- Number of labels.
+- Product name.
+- SKU.
+- Barcode.
+- Selling price, if enabled.
+
+The barcode system must be practical for a real shop.
+
+# 8. INVENTORY MANAGEMENT
+
+Provide complete stock management.
+
+Include:
+- Products.
+- Product categories.
+- Brands.
+- Models.
+- Product descriptions.
+- SKU.
+- Barcode.
+- Purchase price.
+- Selling price.
+- Quantity.
+- Minimum stock.
+- Maximum stock where useful.
+- Supplier.
+- Product images.
+- Product status.
+- Shelf or storage location.
+- Serial number or IMEI where relevant.
+
+Support:
+- Stock additions.
+- Stock deductions.
+- Stock adjustments.
+- Damaged products.
+- Lost products.
+- Returned products.
+- Inventory counts.
+- Stocktaking.
+- Low-stock alerts.
+- Out-of-stock alerts.
+- Inventory movement history.
+- Inventory valuation.
+- Product profit calculations.
+
+Every stock change must have a recorded reason and appropriate history.
+
+# 9. MOBILE PHONES AND IMEI / SERIAL NUMBERS
+
+Mobile phones must support individual device identification.
+
+Include:
+- IMEI.
+- Serial number.
+- Brand.
+- Model.
+- Color.
+- Storage capacity.
+- RAM where applicable.
+- Purchase price.
+- Selling price.
+- Supplier.
+- Warranty duration.
+- Purchase date.
+- Sale date.
+- Customer linked to the sale.
+- Device status.
+
+Where appropriate, support multiple IMEI or serial numbers per product model.
+
+Prevent accidental duplicate IMEI entries.
+
+Keep the device's sales and warranty history accessible.
+
+# 10. SPARE PARTS AND REPAIR PARTS MANAGEMENT
+
+This section is extremely important.
+
+I need a complete spare parts inventory system, connected to repairs and normal inventory management.
+
+Each spare part should support:
+- Part name.
+- Category.
+- SKU.
+- Barcode.
+- Compatible phone brand.
+- Compatible phone model.
+- Part quality or grade.
+- Color.
+- Purchase price.
+- Selling price.
+- Available quantity.
+- Reserved quantity.
+- Damaged quantity.
+- Minimum stock.
+- Supplier.
+- Shelf location.
+- Notes.
+
+Support different quality levels where relevant, such as:
+- Original.
+- OEM.
+- Compatible.
+- Refurbished.
+- Used.
+
+The system must distinguish between:
+- Available stock.
+- Reserved stock.
+- Used/consumed stock.
+- Damaged stock.
+
+Repair integration:
+- Search spare parts by name, SKU, barcode or compatible phone model.
+- Add parts to repair orders.
+- Reserve parts when appropriate.
+- Deduct stock when parts are actually used.
+- Release reserved stock when a repair is cancelled.
+- Prevent double deduction.
+- Record every movement.
+- Track the cost of parts used in each repair.
+- Include parts cost in repair profitability.
+
+A repair must not accidentally consume a part twice.
+
+# 11. REPAIR MANAGEMENT
+
+Build a complete mobile phone repair management system.
+
+Each repair record should include:
+
+Customer information:
+- Customer name.
+- Phone number.
+- Address where applicable.
+
+Device information:
+- Phone brand.
+- Model.
+- IMEI or serial number.
+- Color.
+- Device condition.
+- Accessories received.
+- Visible damage.
+- Photos where appropriate.
+
+Repair information:
+- Customer's reported problem.
+- Diagnosis.
+- Repair description.
+- Assigned technician.
+- Labor cost.
+- Spare parts used.
+- Parts cost.
+- Total repair price.
+- Amount paid.
+- Remaining balance.
+- Estimated completion date.
+- Actual completion date.
+- Warranty period.
+
+Repair statuses should include:
+- Received.
+- Waiting for diagnosis.
+- Diagnosed.
+- Waiting for customer approval.
+- Waiting for parts.
+- In progress.
+- Ready for pickup.
+- Delivered.
+- Cancelled.
+
+Allow the shop to:
+- Create repair tickets.
+- Edit repair details.
+- Assign technicians.
+- Add diagnosis notes.
+- Add internal notes.
+- Add customer-facing notes.
+- Add parts.
+- Reserve parts.
+- Record labor charges.
+- Update repair status.
+- Record payments.
+- Print repair receipts.
+- Print estimates.
+- Print completion receipts.
+- Track repair history.
+- Search by customer, phone number, ticket number, IMEI or device model.
+
+Provide a repair ticket number that is unique.
+
+Customers should be able to receive a professional receipt when leaving their device at the shop.
+
+# 12. WARRANTY MANAGEMENT
+
+Provide complete warranty tracking.
+
+Include:
+- Product warranty.
+- Repair warranty.
+- Warranty start date.
+- Warranty end date.
+- Warranty duration.
+- Customer information.
+- Original invoice.
+- Product or repair information.
+- Warranty status.
+- Warranty claims.
+- Warranty notes.
+
+Warranty must be calculated correctly from the relevant delivery or sale date.
+
+Allow warranty claims to be linked to the original sale or repair.
+
+Show expired and active warranties.
+
+# 13. PURCHASES AND SUPPLIERS
+
+Include:
+- Supplier management.
+- Supplier contact information.
+- Purchase invoices.
+- Purchase invoice numbers.
+- Purchase dates.
+- Products purchased.
+- Spare parts purchased.
+- Quantities.
+- Purchase prices.
+- Discounts.
+- Taxes where configured.
+- Total purchase amount.
+- Amount paid.
+- Remaining balance.
+- Payment method.
+- Supplier debts.
+- Supplier payment history.
+- Purchase returns.
+
+Stock must update correctly after confirmed purchases.
+
+Allow partial payments and outstanding supplier balances.
+
+# 14. CUSTOMERS
+
+Provide a complete customer management system.
+
+Include:
+- Customer name.
+- Phone number.
+- Address.
+- Email where applicable.
+- Notes.
+- Total purchases.
+- Total payments.
+- Outstanding balance.
+- Sales history.
+- Repair history.
+- Warranty history.
+- Return history.
+- Payment history.
+
+Allow searching and filtering customers.
+
+A customer profile should show all relevant transactions and history.
+
+# 15. CUSTOMER AND SUPPLIER DEBTS
+
+Build a reliable debt management system.
+
+Include:
+- Customer debts.
+- Supplier debts.
+- Partial payments.
+- Full payments.
+- Payment dates.
+- Payment methods.
+- Due dates.
+- Remaining balances.
+- Transaction history.
+- Payment receipts.
+- Customer statements.
+- Supplier statements.
+
+Allow a payment to be allocated to the appropriate invoice or outstanding balance.
+
+All balances must update automatically and accurately.
+
+Prevent duplicate payment records.
+
+# 16. RETURNS AND EXCHANGES
+
+Support:
+- Product returns.
+- Partial returns.
+- Full returns.
+- Exchanges.
+- Refunds.
+- Store credit.
+- Return reasons.
+- Returned product condition.
+- Original invoice reference.
+- Customer details.
+- Payment adjustments.
+- Stock adjustments.
+
+Ensure returned stock is only added back when appropriate.
+
+Damaged returned products must not automatically become available stock.
+
+Keep a complete return and exchange history.
+
+# 17. CASH REGISTER AND CASH MANAGEMENT
+
+Include:
+- Opening cash balance.
+- Opening cash session.
+- Closing cash session.
+- Cash sales.
+- Cash purchases.
+- Customer payments.
+- Supplier payments.
+- Expenses.
+- Refunds.
+- Cash withdrawals.
+- Cash additions.
+- Expected cash.
+- Actual cash.
+- Difference or variance.
+- Session history.
+
+Every movement must be recorded with:
+- Date and time.
+- User.
+- Movement type.
+- Amount.
+- Description.
+- Related transaction where applicable.
+
+Provide a professional cash closing report.
+
+# 18. EXPENSE MANAGEMENT
+
+Include:
+- Expense categories.
+- Expense descriptions.
+- Amount.
+- Date.
+- Payment method.
+- Responsible employee.
+- Notes.
+- Receipt attachment where applicable.
+
+Expenses must be included correctly in reports and profit calculations.
+
+# 19. PROFESSIONAL INVOICES, BILLS AND RECEIPTS
+
+This is another essential requirement.
+
+I need professional, printable documents for the shop.
+
+Every invoice and receipt must display the shop's information and transaction details.
+
+The store information should be configurable in Settings:
+- Store name: AR Mobile Shop by default.
+- Store logo.
+- Address.
+- Phone number.
+- Email.
+- Tax or registration information where applicable.
+- Additional information.
+- Footer message.
+- Return policy.
+- Warranty policy.
+
+Every document must display:
+- Unique invoice or receipt number.
+- Exact transaction date.
+- Transaction time.
+- Customer name.
+- Customer phone number where applicable.
+- Cashier or employee name.
+- Product or service descriptions.
+- Quantities.
+- Unit prices.
+- Discounts.
+- Taxes where applicable.
+- Subtotal.
+- Total.
+- Amount paid.
+- Remaining balance.
+- Payment method.
+- Warranty information where applicable.
+
+Generate documents for:
+- Sales invoices.
+- POS receipts.
+- Customer payments.
+- Supplier payments.
+- Purchase invoices.
+- Repair intake receipts.
+- Repair estimates.
+- Repair completion receipts.
+- Repair warranty receipts.
+- Refund receipts.
+- Exchange receipts.
+- Customer statements.
+- Supplier statements.
+- Expense receipts where appropriate.
+
+Printing requirements:
+- 58mm thermal printers.
+- 80mm thermal printers.
+- A4 paper.
+- PDF export.
+- Print preview.
+- Reprint previous invoices.
+- Save or export PDF files.
+- Professional document layout.
+- Correct currency formatting in DZD.
+- Arabic, French and English document support.
+- Correct RTL and LTR layout.
+
+The shop name, date and invoice number must never be missing from generated bills.
+
+Allow invoice customization from Settings.
+
+# 20. REPORTS AND STATISTICS
+
+Provide accurate reports for:
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Yearly sales.
+- Total revenue.
+- Gross profit.
+- Net profit.
+- Product profit.
+- Product sales.
+- Best-selling products.
+- Slow-moving products.
+- Inventory valuation.
+- Low-stock products.
+- Purchases.
+- Supplier payments.
+- Customer payments.
+- Customer debts.
+- Supplier debts.
+- Repair revenue.
+- Repair costs.
+- Technician performance.
+- Employee performance.
+- Expenses.
+- Cash register.
+- Returns and refunds.
+- Warranty claims.
+
+Include date filters and relevant search filters.
+
+Allow reports to be printed and exported to PDF or CSV.
+
+Calculations must use actual transaction data and account correctly for discounts, returns, expenses and cost of goods.
+
+# 21. EMPLOYEES AND PERMISSIONS
+
+Provide role-based access control.
+
+Roles should include:
+- Administrator.
+- Manager.
+- Cashier.
+- Technician.
+
+Allow the administrator to manage permissions.
+
+Examples:
+- Only authorized users can delete or cancel sales.
+- Only authorized users can edit purchase prices.
+- Only authorized users can modify inventory quantities.
+- Only authorized users can access profit reports.
+- Only authorized users can reset data.
+- Only authorized users can manage users and settings.
+
+Include:
+- Secure login.
+- Password hashing.
+- User management.
+- User activity logs.
+- Transaction history.
+- Created-by information.
+- Permission checks on the backend, not just hidden interface buttons.
+
+Do not store passwords as plain text.
+
+# 22. THREE COMPLETE LANGUAGES
+
+The application must support:
+
+1. Arabic.
+2. French.
+3. English.
+
+Arabic:
+- Full RTL layout.
+- Correct Arabic alignment.
+- Proper Arabic text rendering.
+- Arabic invoices and receipts.
+
+French:
+- Complete French translations.
+- Correct French formatting.
+- French invoices and receipts.
+
+English:
+- Complete English translations.
+- Correct LTR layout.
+- English invoices and receipts.
+
+Requirements:
+- Language selector in the application.
+- Save the selected language.
+- Apply the language consistently across all pages.
+- Translate buttons, menus, tables, forms, errors, notifications, reports, invoices and settings.
+- No mixed-language screens.
+- No untranslated technical labels left in the interface.
+
+Do not simply translate the dashboard. All modules must support all three languages.
+
+# 23. SETTINGS
+
+Create or complete a settings section for:
+- Store information.
+- Store name and logo.
+- Address and contact details.
+- Currency.
+- Language.
+- Invoice customization.
+- Receipt customization.
+- Tax settings.
+- Warranty defaults.
+- Barcode settings.
+- Barcode label sizes.
+- Printer settings.
+- Default paper size.
+- Stock alerts.
+- Backup settings.
+- User permissions.
+- Application preferences.
+
+Use DZD as the default currency.
+
+# 24. BACKUP AND RESTORE
+
+The application must protect the shop's data.
+
+Include:
+- Manual database backup.
+- Automatic scheduled backups.
+- Backup history.
+- Backup date and time.
+- Backup location settings.
+- Restore from backup.
+- Backup validation.
+- Confirmation before restore.
+- Backup before destructive operations.
+
+Backups must include the required database and associated uploaded files.
+
+Ensure SQLite is handled safely, including WAL and SHM files. Use a proper SQLite backup method rather than copying an active database unsafely.
+
+# 25. SECURITY AND RELIABILITY
+
+Make the application reliable for everyday business use.
+
+Requirements:
+- Secure authentication.
+- Password hashing.
+- Input validation.
+- Permission checks.
+- Safe database transactions.
+- Error handling.
+- Duplicate prevention.
+- Data integrity checks.
+- Safe application shutdown.
+- Database migration support.
+- No accidental data loss.
+- No duplicate stock deductions.
+- No duplicate payments.
+- No incorrect invoice totals.
+- No broken navigation.
+- No dead buttons.
+- No fake statistics.
+- No placeholder functionality presented as completed functionality.
+
+Do not expose the database or sensitive user information unnecessarily.
+
+# 26. PERFORMANCE AND USER EXPERIENCE
+
+The application must remain fast and usable with a large number of:
+- Products.
+- Customers.
+- Sales.
+- Invoices.
+- Repairs.
+- Spare parts.
+- Transactions.
+
+Add appropriate pagination, filtering and search.
+
+Avoid unnecessary database loading.
+
+Make sure the interface remains usable on common Windows desktop screen sizes.
+
+Keep the existing design consistent.
+
+# 27. INSTALLATION, UPDATES AND UNINSTALLATION
+
+The installer must:
+- Install the application in a suitable Windows location.
+- Create shortcuts.
+- Include the application icon.
+- Include all required runtime files.
+- Initialize a clean database on first installation.
+- Work without a separate Node.js installation.
+- Work without internet.
+- Open the desktop application directly.
+
+Updates must:
+- Preserve the existing database.
+- Preserve uploaded images and files.
+- Preserve invoices and backups.
+- Apply database migrations safely.
+- Never reset business data.
+
+Uninstallation must not silently delete the user's database, invoices, photos or backups. Clearly explain data-removal choices if a complete removal option is provided.
+
+# 28. REQUIRED TESTING
+
+Before delivering the project, test the actual application.
+
+At minimum, verify these workflows:
+
+1. Fresh installation creates a clean database.
+2. Application opens without internet.
+3. Application closes and reopens successfully.
+4. Data remains saved after restarting.
+5. Administrator login works.
+6. Permissions work correctly.
+7. Create a product.
+8. Generate and print a barcode.
+9. Scan a barcode using a USB scanner.
+10. Complete a POS sale.
+11. Print a sales invoice.
+12. Record a partial payment.
+13. Check customer debt.
+14. Create a purchase.
+15. Check inventory increases.
+16. Add spare parts.
+17. Create a repair ticket.
+18. Reserve a spare part.
+19. Consume a spare part.
+20. Verify that stock is deducted exactly once.
+21. Cancel a repair and verify reserved stock is released.
+22. Print a repair receipt.
+23. Record a warranty claim.
+24. Process a return or exchange.
+25. Open and close the cash register.
+26. Record an expense.
+27. Verify reports and profit calculations.
+28. Switch between Arabic, French and English.
+29. Print Arabic, French and English documents.
+30. Create a backup.
+31. Restore a backup.
+32. Install an update and verify that existing data remains intact.
+
+Fix any problems discovered during testing.
+
+Do not claim that something works if you have not tested it.
+
+# 29. FINAL DELIVERABLES
+
+I expect you to provide:
+
+1. Complete updated source code.
+2. Fully working Windows desktop application.
+3. Professional Windows `.exe` installer.
+4. Application icon.
+5. Electron or other desktop configuration.
+6. Database initialization and migration system.
+7. Offline-ready bundled assets.
+8. All three languages.
+9. All existing features preserved.
+10. All additional features described in this request.
+11. Instructions for building the application.
+12. Instructions for installing and using it.
+13. A clear list of completed features.
+14. A clear list of anything that could not be completed or tested.
+
+Do not only give me instructions or code snippets. Modify the actual project and provide the finished files.
+
+---
+
+# FINAL INSTRUCTIONS — READ CAREFULLY
+
+- Work on the uploaded source project.
+- Inspect the entire project before editing.
+- Preserve the existing theme and interface.
+- Do not remove existing functionality.
+- Do not replace working features with placeholders.
+- Do not create fake buttons or fake reports.
+- Do not leave unfinished modules.
+- Do not require internet for normal operations.
+- Do not require the user to open CMD.
+- Do not require the user to install Node.js.
+- Do not reset the database on every launch.
+- Do not include old development or test business data in the fresh installation.
+- Do not destroy user data during upgrades.
+- Make sure barcode scanning, repair parts, stock management and professional invoices work together correctly.
+
+**The final result must be a complete, professional, offline-capable AR Mobile Shop Windows desktop application, ready for real daily use in a mobile phone shop.**
+
+If a requirement cannot be implemented because of a technical limitation, explain the limitation honestly and provide the best working alternative. Do not silently omit it.
